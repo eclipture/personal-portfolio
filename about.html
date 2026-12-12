@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About Murad Khudaverdov, an Information Technology student at ADA University">
+    <title>About | Murad Khudaverdov</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header" id="site-header">
+        <nav class="main-navigation" aria-label="Main navigation">
+            <a class="site-name" href="index.html">Murad Khudaverdov</a>
+            <ul class="nav-list">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link active" href="about.html" aria-current="page">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-content" id="main-content">
+        <section class="hero about-hero" id="about">
+            <div class="hero-content">
+                <p class="hero-label">ABOUT ME</p>
+                <h1 class="hero-title">Curious mind. Creative builder.</h1>
+                <p class="hero-introduction">
+                    I am Murad Khudaverdov, an Information Technology student at ADA University
+                    with interests in technology, programming, and problem-solving.
+                    This page will continue to develop as I gain experience and complete new work.
+                </p>
+            </div>
+            <figure class="profile about-profile">
+                <img class="profile-photo" id="profile-photo" src="images/profile.jpg" alt="Portrait placeholder for Murad Khudaverdov">
+            </figure>
+        </section>
+
+        <section class="logic-lab" id="logic-lab" aria-labelledby="logic-lab-title">
+            <header class="logic-lab-header">
+                <div>
+                    <p class="logic-lab-label">INTERACTIVE CIRCUIT LAB</p>
+                    <h2 id="logic-lab-title">LOGIC LAB — Unlock My Profile</h2>
+                </div>
+                <div class="logic-score" aria-live="polite">
+                    <span>Score</span>
+                    <strong id="logic-score-value">0</strong>
+                </div>
+            </header>
+
+            <p class="logic-scenario">
+                Technician, a digital system has locked your access to the profile.
+                Solve each circuit to restore the system and discover the profile modules.
+            </p>
+
+            <div class="logic-game-toolbar">
+                <div class="logic-overall-progress" aria-label="Overall game progress">
+                    <span id="logic-progress-label">0 of 3 circuits restored</span>
+                    <div
+                        class="logic-progress-track"
+                        id="logic-progress-track"
+                        role="progressbar"
+                        aria-valuemin="0"
+                        aria-valuemax="3"
+                        aria-valuenow="0"
+                        aria-label="Circuits restored"
+                    >
+                        <div class="logic-progress-fill" id="logic-progress-fill"></div>
+                    </div>
+                </div>
+                <button class="logic-button" id="logic-skip" type="button">Skip game and view my profile</button>
+            </div>
+
+            <div class="logic-level-progress" id="logic-level-progress" aria-label="Challenge level progress">
+                <div class="logic-level-step is-active" data-level-step="1"><span>01</span> AND</div>
+                <div class="logic-level-step" data-level-step="2"><span>02</span> OR</div>
+                <div class="logic-level-step" data-level-step="3"><span>03</span> COMBINED</div>
+            </div>
+
+            <div class="logic-console" id="logic-console">
+                <div class="logic-challenge">
+                    <p class="logic-level-label" id="logic-level-label">LEVEL 1 / 3</p>
+                    <h3 id="logic-level-title">AND Gate</h3>
+                    <p id="logic-objective"></p>
+                    <p class="logic-target">Target output: <strong id="logic-target-value">1</strong></p>
+
+                    <div class="logic-controls" id="logic-controls" aria-label="Binary input switches"></div>
+
+                    <div class="logic-actions">
+                        <button class="logic-button logic-button-primary" id="logic-check" type="button">Check answer</button>
+                        <button class="logic-button" id="logic-hint" type="button">Show hint</button>
+                    </div>
+
+                    <p class="logic-feedback" id="logic-feedback" role="status" aria-live="polite"></p>
+                </div>
+
+                <div class="logic-circuit-panel">
+                    <svg class="logic-circuit" id="logic-circuit" viewBox="0 0 560 300" role="img" aria-label="Digital logic circuit diagram"></svg>
+                    <div class="logic-output" aria-live="polite">
+                        <span>Current output</span>
+                        <strong id="logic-output-value">0</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="logic-complete" id="logic-complete" role="status" aria-live="polite" hidden>
+                <p class="logic-level-label">LAB COMPLETE</p>
+                <h3>SYSTEM RESTORED</h3>
+                <p>Congratulations. All three circuits have been restored.</p>
+                <p class="logic-final-score">Final score: <strong id="logic-final-score">0</strong> / 300</p>
+                <button class="logic-button logic-button-primary" id="logic-replay" type="button">Play again</button>
+            </div>
+
+            <div class="logic-profile-modules" id="logic-profile-modules" aria-label="Unlocked profile modules">
+                <article class="logic-profile-module" data-profile-module="education">
+                    <button class="logic-module-button" type="button" disabled aria-disabled="true" data-module-target="education">
+                        <span class="logic-module-icon" aria-hidden="true">LOCK</span>
+                        <span>
+                            <strong>Education</strong>
+                            <small>Locked · solve AND circuit</small>
+                        </span>
+                    </button>
+                    <p class="logic-module-preview" hidden>School No. 23 · Landau School · ADA University</p>
+                </article>
+
+                <article class="logic-profile-module" data-profile-module="achievements">
+                    <button class="logic-module-button" type="button" disabled aria-disabled="true" data-module-target="qualifications">
+                        <span class="logic-module-icon" aria-hidden="true">LOCK</span>
+                        <span>
+                            <strong>Achievements</strong>
+                            <small>Locked · solve OR circuit</small>
+                        </span>
+                    </button>
+                    <p class="logic-module-preview" hidden>IELTS · SAT · Mathematics competitions · Chess</p>
+                </article>
+
+                <article class="logic-profile-module" data-profile-module="projects">
+                    <button class="logic-module-button" type="button" disabled aria-disabled="true" data-module-target="activities">
+                        <span class="logic-module-icon" aria-hidden="true">LOCK</span>
+                        <span>
+                            <strong>Projects &amp; Experience</strong>
+                            <small>Locked · solve combined circuit</small>
+                        </span>
+                    </button>
+                    <p class="logic-module-preview" hidden>Logic Gates · Hour of Code · LEGO Mindstorms Robotics</p>
+                </article>
+
+                <article class="logic-profile-module" data-profile-module="vision">
+                    <button class="logic-module-button" type="button" disabled aria-disabled="true" data-module-target="personal-vision">
+                        <span class="logic-module-icon" aria-hidden="true">LOCK</span>
+                        <span>
+                            <strong>Personal Vision</strong>
+                            <small>Locked · restore all circuits</small>
+                        </span>
+                    </button>
+                    <p class="logic-module-preview" hidden>IT · Data Science · AI · Education and research in Azerbaijan</p>
+                </article>
+            </div>
+
+            <p class="logic-unlock-notice" id="logic-unlock-notice" role="status" aria-live="polite" hidden></p>
+
+        </section>
+
+        <section class="about-section" id="background" aria-labelledby="background-title">
+            <header class="section-header">
+                <p class="section-label">01 / BACKGROUND</p>
+                <h2 class="section-title" id="background-title">My Journey</h2>
+            </header>
+            <div class="content-card">
+                <p>I am currently studying Information Technology at ADA University in Baku, Azerbaijan. I am building my knowledge of information systems and developing practical skills through university coursework and personal projects.</p>
+                <p id="personal-vision">My long-term goals include developing expertise in Information Technology, Data Science, and Artificial Intelligence, with an interest in pursuing advanced studies, potentially at the PhD level. I hope to contribute to education and research in Azerbaijan, particularly in Data Science.</p>
+            </div>
+        </section>
+
+        <section class="about-section" id="education" aria-labelledby="education-title">
+            <header class="section-header">
+                <p class="section-label">02 / EDUCATION</p>
+                <h2 class="section-title" id="education-title">Education Timeline</h2>
+            </header>
+            <ol class="timeline" aria-label="Education history">
+                <li class="timeline-item"><time class="timeline-date">2026–Present</time><div class="timeline-content"><h3>ADA University</h3><p>Bachelor of Information Technology</p></div></li>
+                <li class="timeline-item"><time class="timeline-date">2021–2026</time><div class="timeline-content"><h3>Landau School, Baku</h3></div></li>
+                <li class="timeline-item"><time class="timeline-date">2015–2021</time><div class="timeline-content"><h3>School No. 23</h3></div></li>
+            </ol>
+        </section>
+
+        <section class="about-section" id="qualifications" aria-labelledby="qualifications-title">
+            <header class="section-header"><p class="section-label">03 / QUALIFICATIONS</p><h2 class="section-title" id="qualifications-title">Qualifications</h2></header>
+            <ul class="detail-list">
+                <li class="detail-card"><h3>IELTS Academic</h3><p>Score: 8.0</p></li>
+                <li class="detail-card"><h3>SAT</h3><p>1510 (1530 superscore)</p></li>
+                <li class="detail-card"><h3>School Diploma</h3></li>
+            </ul>
+        </section>
+
+        <section class="about-section" id="achievements" aria-labelledby="achievements-title">
+            <header class="section-header"><p class="section-label">04 / ACHIEVEMENTS</p><h2 class="section-title" id="achievements-title">Achievements</h2></header>
+            <ul class="detail-list">
+                <li class="detail-card"><h3>BBI Winner</h3><p>2023</p></li>
+                <li class="detail-card"><h3>Aurora Math Challenge</h3><p>Top 1%, 2023</p></li>
+                <li class="detail-card"><h3>SEAMO 2024 Bronze Medal</h3><p>Azerbaijan national round; qualified for the international round.</p></li>
+                <li class="detail-card"><h3>Chess</h3><p>FIDE rating of approximately 1800; First Category.</p></li>
+            </ul>
+        </section>
+
+        <section class="about-section" id="activities" aria-labelledby="activities-title">
+            <header class="section-header"><p class="section-label">05 / ACTIVITIES</p><h2 class="section-title" id="activities-title">Activities</h2></header>
+            <ul class="detail-list">
+                <li class="detail-card"><h3>UPS GreenMiles — Founder</h3><p>Redesigned logistics for sustainability, replacing 40% of van routes with bicycle deliveries and reducing CO₂ emissions by 22%.</p></li>
+                <li class="detail-card"><h3>PostTech Digital Sustainability Lab</h3><p>Introduced AI-based postal routing, bicycle delivery, and recycling kiosks, reducing CO₂ emissions by 25%.</p></li>
+                <li class="detail-card"><h3>EcoHikes Youth Movement — Leader</h3><p>Organized 30+ environmental hikes with 800+ participants and collected 5,000 biodiversity records.</p></li>
+                <li class="detail-card"><h3>Caspian Sea Youth Innovation Project — Founder</h3><p>Led coastal cleanup and restoration initiatives, removing 25 tons of waste and restoring 3,000 plants.</p></li>
+                <li class="detail-card"><h3>EcoVoices Youth Radio — Founder/Host</h3><p>Created a weekly environmental radio show and produced 40+ episodes about climate change, recycling, and renewable energy.</p></li>
+                <li class="detail-card"><h3>SeaBreeze EcoFest — Founder</h3><p>Organized sustainable public events promoting recycling and clean energy, attracting 5,000+ attendees.</p></li>
+                <li class="detail-card"><h3>MycoLab: Sustainable Mushroom Innovations</h3><p>Developed an urban mushroom-farming initiative that recycled organic waste and produced sustainable food and personal-care products.</p></li>
+                <li class="detail-card"><h3>Green Family Home Initiative</h3><p>Introduced solar heating, recycling, and composting practices to promote sustainable living.</p></li>
+                <li class="detail-card"><h3>Cycle4Change School Gym Corner — Founder</h3><p>Launched a school cycling initiative involving 500+ students and raising funds for hospitals and environmental projects.</p></li>
+                <li class="detail-card"><h3>Global Voices Intercultural Exchange — Founder</h3><p>Created an international youth exchange connecting students from 15 countries through cultural, artistic, and STEM activities.</p></li>
+            </ul>
+        </section>
+
+        <section class="about-section" id="skills" aria-labelledby="skills-title">
+            <header class="section-header"><p class="section-label">06 / SKILLS &amp; INTERESTS</p><h2 class="section-title" id="skills-title">Skills and Interests</h2></header>
+            <div class="skills-grid">
+                <article class="skill-category"><h3>Areas of Interest</h3><ul class="tag-list"><li class="skill-tag">Programming</li><li class="skill-tag">Technology</li><li class="skill-tag">Artificial Intelligence</li><li class="skill-tag">Data Science</li><li class="skill-tag">Cybersecurity</li></ul></article>
+                <article class="skill-category"><h3>Personal Interests</h3><ul class="tag-list"><li class="skill-tag">Chess</li><li class="skill-tag">Football</li></ul></article>
+            </div>
+        </section>
+
+        <section class="about-section interests-section" id="beyond-screen" aria-labelledby="beyond-screen-title">
+            <header class="section-header">
+                <p class="section-label">07 / OFFLINE INTERESTS</p>
+                <h2 class="section-title" id="beyond-screen-title">Beyond the Screen</h2>
+            </header>
+            <div class="interest-gallery">
+                <figure class="interest-photo interest-photo-one">
+                    <img src="images/interest-1.jpg" alt="Placeholder: personal-interest photograph one; update this description when you add the image.">
+                    <figcaption>Me during training with my amateur team, Arsenal Baku.</figcaption>
+                </figure>
+                <figure class="interest-photo interest-photo-two">
+                    <img src="images/interest-2.jpg" alt="Placeholder: personal-interest photograph two; update this description when you add the image.">
+                    <figcaption>Me playing chess with my grandfather, who has been playing chess for many decades.</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="site-footer">
+        <p class="footer-credit">&copy; <span id="copyright-year">2026</span> Murad Khudaverdov</p>
+        <a class="footer-link" id="github-repository" href="https://github.com/your-username/your-repository">GitHub Repository</a>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
