@@ -84,7 +84,7 @@ To replace a photograph later, overwrite the matching file while keeping its nam
 
 The project uses relative links and local assets, so its pages are suitable for static hosting from the repository root.
 
-## Project links
+## Live Demo
 
-- **Live website:** `[Add the published GitHub Pages URL here]`
-- **GitHub repository:** `[Add the repository URL here]`
+- **Live Website:** [https://eclipture.github.io/personal-portfolio/](https://eclipture.github.io/personal-portfolio/)
+- **GitHub Repository:** [https://github.com/eclipture/personal-portfolio/](https://github.com/eclipture/personal-portfolio/)
